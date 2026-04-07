@@ -6,6 +6,10 @@
 - Keep the first public baseline docs-only
 - Avoid publishing live candidate data or personal workflow records
 
+## Current documented direction
+
+- Initial journal-driven repo baseline wiring
+
 ## Next credible layer
 
 - Add safe example exports derived from fixture data

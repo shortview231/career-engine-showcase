@@ -23,3 +23,4 @@ This repo documents the job discovery pipeline that already exists in the adjace
 
 The current implementation source lives in `~/Desktop/Projects/Luna_Career_Scraper`.
 This public repo is the outward-facing baseline layer derived from that working system.
+{render_recent_work_section(aggregate, "Current Journal-Driven Emphasis")}

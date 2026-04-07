@@ -20,3 +20,10 @@ The strongest truthful claims supported by the current workspace are:
 ## Public baseline posture
 
 The first export does not try to mirror the full private working tree. It exposes the system shape, scope boundaries, and current workflow truthfully so the public repo starts from credibility rather than surface polish.
+
+## Recent Journal-Derived Work
+
+- Initial journal-driven repo baseline wiring
+- Journal-driven repo generation implemented
+- Mirror-backed export architecture active
+- Repo baseline generation now wired to LV_JOURNAL.json
