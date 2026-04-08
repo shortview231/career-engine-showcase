@@ -1,32 +1,41 @@
 # Overview
 
-`career-engine-showcase` is the public baseline for the career discovery and scoring engine that feeds Luna-adjacent workflows.
+`career-engine-showcase` is the public baseline for a real career discovery and scoring engine that supports Luna-adjacent workflows.
 
-The strongest truthful claims supported by the current workspace are:
+## What is credible today
 
-- A real CLI-driven pipeline already exists
-- The pipeline stores state in SQLite and emits deterministic JSON snapshots
-- Scoring is rule-based and documented
-- Public-only, low-volume, terms-respecting collection is the intended collection policy
+- A working CLI-driven pipeline already exists
+- Listings are normalized and stored in SQLite
+- Scoring and prioritization are rule-based rather than hand-waved
+- Deterministic exports are part of the system contract
+- Public-safe proof artifacts demonstrate the workflow shape without exposing private candidate data
 
-## Current evidence
+## What this public repo is showing
 
-- README summary: # Luna Career Scraper Public job discovery and scoring pipeline for Luna-adjacent workflows. This repository is responsible for: - discovering public job postings - normalizing source payloads into stable job records - deduplicating overlapping postings - scoring jobs against a local fit profile...
-- Architecture note: # Architecture The v1 pipeline is: `discover -> normalize -> dedupe -> score -> shortlist -> export` SQLite is the system of record. JSON exports are generated per run under `exports/runs/<run_id>/`.
-- Export contract note: # Export Contract Exports are deterministic JSON snapshots with the top-level envelope: ```json { "source": "luna_career_scraper", "snapshot_at": "2026-03-30T23:00:00Z", "records": [] } ``` Candidate records now also expose first-class p...
-- Scoring note: # Scoring The scoring engine uses weighted additive scoring with explicit penalties and a balanced pass gate.
-- Source policy note: # Source Policy Only public-facing, low-volume, terms-respecting collection is in scope. Login-required scraping and anti-TOS work are out of scope.
+The goal of this repository is not to mirror the entire private working tree. Its purpose is to make the system legible in public:
 
-## Public baseline posture
+- the pipeline shape
+- the architectural framing
+- the export-oriented workflow
+- the proof layer for review queues, listing triage, and packet-linked drafting
 
-The first export does not try to mirror the full private working tree. It exposes the system shape, scope boundaries, and current workflow truthfully so the public repo starts from credibility rather than surface polish.
+## Why the public baseline matters
 
-This baseline now includes a public-safe demonstration pack that mirrors the core career workflow without publishing private candidate identifiers.
+This repo makes the system easier to evaluate for hiring managers, collaborators, and clients who need to understand what has actually been built. Instead of claiming a polished end-user product, it shows the underlying engineering structure that turns job discovery into a repeatable workflow.
 
-## Recent Journal-Derived Work
+## Current public boundary
 
-- Multi-repo journal-driven publishing now feeds public repo shadow refreshes and portfolio publishing from one structured source.
-- Finalized multi-repo journal-driven publishing so one structured journal source can target all active public repo baselines and the portfolio/pages path.
-- Verified journal-driven generation across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and portfolio publishing inputs.
-- Confirmed mirror-backed export workflow remains the controlled path for shadow refreshes and pending bundle generation.
-- Marked the multi-repo journal-driven publishing workflow as fully live across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and the portfolio/pages...
+- no live candidate identifiers
+- no private application records
+- no login-required scraping
+- no claims of a complete public UI
+
+## Demonstration pack
+
+The public proof pack currently includes:
+
+- architecture and workflow notes in `docs/`
+- sanitized proof visuals in `screenshots/`
+- a safe example export snapshot in `examples/sample_export_snapshot.json`
+
+This keeps the repo concrete enough to inspect while preserving privacy and staying truthful about current scope.

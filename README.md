@@ -1,41 +1,64 @@
 # Career Engine Showcase
 
-Public-facing baseline repository for Luna's career discovery and scoring engine.
+Public-facing baseline for a real career discovery and scoring engine used in Luna-adjacent workflows.
 
-This repo documents the job discovery pipeline that already exists in the adjacent `Luna_Career_Scraper` workspace. It is intentionally conservative: the first baseline focuses on architecture, scoring rules, export shape, and source policy rather than pretending the project is a polished product.
+This repository is intentionally honest about its role. It is not presented as a finished SaaS product or a complete application stack. It is the public engineering layer for an existing working system that already handles structured job discovery, ranking, export generation, and packet-linked review workflows in the adjacent `Luna_Career_Scraper` workspace.
 
-## What exists today
+## Why This Matters
 
-- Public job discovery pipeline with the stages `discover -> normalize -> dedupe -> score -> shortlist -> export`
-- SQLite-backed system of record
+Most job-search tooling is either shallow automation or private operator logic that is hard to evaluate. This repo is meant to show a more engineering-driven alternative:
+
+- job discovery treated as a repeatable pipeline instead of ad hoc browsing
+- scoring and prioritization framed as a documented system
+- exportable outputs that can support review, reporting, and downstream workflow tooling
+- a proof layer that demonstrates the shape of the engine without exposing private candidate data
+
+## What Exists Today
+
+- A real pipeline with the stages `discover -> normalize -> dedupe -> score -> shortlist -> export`
+- SQLite-backed local system of record
 - Deterministic JSON export contract
 - Source adapters for public-facing job boards and hosted ATS platforms
 - Fixture-backed testing mode for safe local development
-- Packets linkage and structured resume-draft workflow in active internal use
+- Packet linkage and structured resume-draft workflow in active internal use
 
-## What this repo does not claim yet
+## Compact Architecture Flow
+
+`discover -> normalize -> dedupe -> score -> shortlist -> packet/draft linkage -> export`
+
+At a high level, the engine collects public listings, normalizes them into a stable schema, removes overlap, scores roles against a fit model, routes them into review queues, links viable records into packet-oriented workflow steps, and emits deterministic exports for downstream use.
+
+## Proof Layer
+
+- `screenshots/career-home-demo.svg` shows run-state, priority buckets, and review queue metrics
+- `screenshots/job-listings-demo.svg` shows listing triage, fit-tier tagging, and detail-view metadata
+- `screenshots/packets-and-draft-demo.svg` shows packet linkage and structured resume-draft workflow
+- `docs/verification.md` explains what each public proof artifact is meant to validate
+- `examples/sample_export_snapshot.json` provides a safe example of the export shape
+
+## Public Positioning
+
+This repo is strongest when read as a credible engineering baseline:
+
+- the working implementation exists elsewhere and is not being misrepresented here
+- the architecture, export model, and proof artifacts are public-safe
+- the repository documents a real system direction with visible operational depth
+- the public boundary is explicit: no private candidate records, no login-required scraping, and no fake product polish
+
+## What This Repo Does Not Claim
 
 - It is not the full Luna UI codebase
 - It is not an auto-apply engine
 - It does not include protected or login-required scraping
 - It does not publish live personal job-application data
 
-## Source of truth
+## Source of Truth
 
 The current implementation source lives in `~/Desktop/Projects/Luna_Career_Scraper`.
-This public repo is the outward-facing baseline layer derived from that working system.
+This repository is the outward-facing baseline derived from that working system.
 
-## Proof layer
+## Recommended GitHub Metadata
 
-- `screenshots/career-home-demo.svg` demonstrates run-state and prioritization metrics
-- `screenshots/job-listings-demo.svg` demonstrates listing triage and job-detail metadata
-- `screenshots/packets-and-draft-demo.svg` demonstrates packet linkage and structured resume-draft output
-- `docs/verification.md` explains what each proof artifact validates
-
-## Current Journal-Driven Emphasis
-
-- Multi-repo journal-driven publishing now feeds public repo shadow refreshes and portfolio publishing from one structured source.
-- Finalized multi-repo journal-driven publishing so one structured journal source can target all active public repo baselines and the portfolio/pages path.
-- Verified journal-driven generation across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and portfolio publishing inputs.
-- Confirmed mirror-backed export workflow remains the controlled path for shadow refreshes and pending bundle generation.
-- Marked the multi-repo journal-driven publishing workflow as fully live across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and the portfolio/pages...
+- Description: `Public baseline for a career discovery and scoring engine with pipeline docs, proof artifacts, and export-oriented workflow framing.`
+- Website: `https://shortview231.github.io/`
+- Topics: `career-engine`, `job-discovery`, `scoring-engine`, `workflow-automation`, `sqlite`, `data-pipeline`, `portfolio`, `proof-pack`

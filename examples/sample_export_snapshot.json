@@ -1,0 +1,29 @@
+{
+  "source": "luna_career_scraper",
+  "snapshot_at": "2026-04-07T18:30:00Z",
+  "records": [
+    {
+      "role_title": "Data Analyst",
+      "company": "Proxy Operations Group",
+      "location": "Remote",
+      "source_type": "hosted_ats",
+      "fit_band": "strong",
+      "priority_bucket": "review_now",
+      "score": 84,
+      "status": "shortlisted",
+      "packet_linked": true
+    },
+    {
+      "role_title": "Business Intelligence Developer",
+      "company": "Signal Retail Systems",
+      "location": "St. Louis, MO",
+      "source_type": "public_job_board",
+      "fit_band": "watch",
+      "priority_bucket": "review_later",
+      "score": 71,
+      "status": "queued",
+      "packet_linked": false
+    }
+  ],
+  "notes": "Public-safe sample showing export structure only. Values and companies are proxy data."
+}
