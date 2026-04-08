@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <style>
+    .bg { fill: #0e1728; }
+    .panel { fill: #10213a; stroke: #2d3f5f; stroke-width: 1; }
+    .title { fill: #dfe9fb; font: 34px 'DejaVu Sans', sans-serif; }
+    .muted { fill: #9eb1cf; font: 16px 'DejaVu Sans', sans-serif; }
+    .label { fill: #9bb0cd; font: 13px 'DejaVu Sans', sans-serif; }
+    .value { fill: #eff5ff; font: 30px 'DejaVu Sans', sans-serif; font-weight: bold; }
+    .row { fill: #d4e1f7; font: 15px 'DejaVu Sans', sans-serif; }
+  </style>
+  <rect class="bg" width="1440" height="900"/>
+  <text class="title" x="28" y="64">Career Engine - Home Overview (Proxy Demo)</text>
+  <text class="muted" x="28" y="96">Public-safe visual proving run ingestion, prioritization, and review pipeline state.</text>
+  <rect class="panel" x="28" y="140" width="270" height="118" rx="14"/><text class="label" x="48" y="176">Latest Scraper Run</text><text class="value" x="48" y="222">run_7db5e4</text>
+  <rect class="panel" x="316" y="140" width="270" height="118" rx="14"/><text class="label" x="336" y="176">Passed Jobs</text><text class="value" x="336" y="222">4</text>
+  <rect class="panel" x="604" y="140" width="270" height="118" rx="14"/><text class="label" x="624" y="176">Maybe Jobs</text><text class="value" x="624" y="222">3</text>
+  <rect class="panel" x="892" y="140" width="270" height="118" rx="14"/><text class="label" x="912" y="176">Packets Ready</text><text class="value" x="912" y="222">2</text>
+  <rect class="panel" x="1180" y="140" width="232" height="118" rx="14"/><text class="label" x="1200" y="176">Rejected</text><text class="value" x="1200" y="222">179</text>
+  <rect class="panel" x="28" y="288" width="1384" height="584" rx="14"/>
+  <text class="row" x="56" y="338">Apply First: 4 | Strong Now: 4 | Junior Friendly: 4 | Stretch: 0 | Long Shot: 3</text>
+  <text class="row" x="56" y="386">Latest Run Summary: Completed | Sources scanned: 3 | Run coverage: 186 jobs</text>
+  <text class="row" x="56" y="434">Recent Activity: Latest scraper run imported; pass/maybe/reject routing complete.</text>
+  <text class="muted" x="56" y="830">Proxy demonstration screenshot for public documentation only. IDs and values are sanitized.</text>
+</svg>

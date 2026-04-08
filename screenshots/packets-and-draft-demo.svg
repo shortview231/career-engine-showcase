@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <style>
+    .bg { fill: #0d1727; }
+    .panel { fill: #11223a; stroke: #31445e; stroke-width: 1; }
+    .title { fill: #dfe9fb; font: 32px 'DejaVu Sans', sans-serif; }
+    .muted { fill: #9eb1cd; font: 15px 'DejaVu Sans', sans-serif; }
+    .txt { fill: #d7e4f8; font: 14px 'DejaVu Sans', sans-serif; }
+    .h { fill: #9bb0ce; font: 13px 'DejaVu Sans', sans-serif; }
+  </style>
+  <rect class="bg" width="1440" height="900"/>
+  <text class="title" x="28" y="60">Career Engine - Packets + Resume Draft (Proxy Demo)</text>
+  <text class="muted" x="28" y="92">Public-safe packet linkage and generated draft evidence with redacted identity details.</text>
+  <rect class="panel" x="28" y="128" width="690" height="350" rx="14"/>
+  <text class="h" x="52" y="166">Packet Foundation</text>
+  <text class="txt" x="52" y="204">Active baseline: Candidate Resume 2026 (proxy)</text>
+  <text class="txt" x="52" y="232">Canonical path: /Career/Baseline/Resume</text>
+  <text class="txt" x="52" y="260">Packet linkage: Enabled | Cover letter generator: Deferred</text>
+  <text class="txt" x="52" y="288">Structured draft generator: Enabled</text>
+  <text class="txt" x="52" y="336">Job-scoped packet: packet-47045... | role_family: data_analyst</text>
+  <rect class="panel" x="734" y="128" width="678" height="744" rx="14"/>
+  <text class="h" x="758" y="166">Resume Draft Viewer</text>
+  <text class="txt" x="758" y="204">Candidate: Redacted Name</text>
+  <text class="txt" x="758" y="232">Target Company: Current Atlas | Target Role: Senior Product Engineer</text>
+  <text class="txt" x="758" y="260">Core Skills: SQL, Python, ETL, Warehousing, Analytics</text>
+  <text class="txt" x="758" y="308">Selected Projects</text>
+  <text class="txt" x="758" y="336">- Wallet Engine / Personal Finance Automation System</text>
+  <text class="txt" x="758" y="364">- Retail Operations Simulator (Vending-First Training Platform)</text>
+  <text class="txt" x="758" y="412">Professional Experience: summarized in structured bullet form.</text>
+  <text class="muted" x="758" y="824">This demo intentionally redacts personal contact details and private identifiers.</text>
+</svg>

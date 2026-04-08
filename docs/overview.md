@@ -21,9 +21,12 @@ The strongest truthful claims supported by the current workspace are:
 
 The first export does not try to mirror the full private working tree. It exposes the system shape, scope boundaries, and current workflow truthfully so the public repo starts from credibility rather than surface polish.
 
+This baseline now includes a public-safe demonstration pack that mirrors the core career workflow without publishing private candidate identifiers.
+
 ## Recent Journal-Derived Work
 
-- Initial journal-driven repo baseline wiring
-- Journal-driven repo generation implemented
-- Mirror-backed export architecture active
-- Repo baseline generation now wired to LV_JOURNAL.json
+- Multi-repo journal-driven publishing now feeds public repo shadow refreshes and portfolio publishing from one structured source.
+- Finalized multi-repo journal-driven publishing so one structured journal source can target all active public repo baselines and the portfolio/pages path.
+- Verified journal-driven generation across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and portfolio publishing inputs.
+- Confirmed mirror-backed export workflow remains the controlled path for shadow refreshes and pending bundle generation.
+- Marked the multi-repo journal-driven publishing workflow as fully live across career-engine-showcase, wallet-engine-public, retail-operations-simulator, and the portfolio/pages...

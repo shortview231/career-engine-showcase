@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <style>
+    .bg { fill: #0d1626; }
+    .panel { fill: #111f35; stroke: #31435f; stroke-width: 1; }
+    .title { fill: #e0e9fa; font: 33px 'DejaVu Sans', sans-serif; }
+    .muted { fill: #9bb0cd; font: 15px 'DejaVu Sans', sans-serif; }
+    .chip { fill: #17365a; stroke: #40688e; stroke-width: 1; rx: 8; }
+    .txt { fill: #d7e4fa; font: 14px 'DejaVu Sans', sans-serif; }
+    .h { fill: #9eb3d0; font: 13px 'DejaVu Sans', sans-serif; }
+  </style>
+  <rect class="bg" width="1440" height="900"/>
+  <text class="title" x="28" y="60">Career Engine - Job Listings + Detail (Proxy Demo)</text>
+  <text class="muted" x="28" y="92">Public-safe view of ranking buckets, metadata, and operator actions.</text>
+  <rect class="panel" x="28" y="126" width="690" height="746" rx="14"/>
+  <rect class="panel" x="734" y="126" width="678" height="746" rx="14"/>
+  <text class="h" x="52" y="164">Passed Jobs</text>
+  <text class="txt" x="52" y="202">Junior Data Engineer | Pipeline Works | Remote</text>
+  <text class="txt" x="52" y="232">Tags: Get Me In Now, Strong Now, Junior, Tier1 Target</text>
+  <text class="txt" x="52" y="280">Data Analyst | Acme Data Systems | Remote</text>
+  <text class="txt" x="52" y="310">Tags: Maybe Data Systems, Junior, Tier1 Target</text>
+  <text class="txt" x="52" y="358">Reporting Analyst | Local Ops Group | Hybrid</text>
+  <text class="txt" x="52" y="388">Tags: Strong Now, Junior, Tier1 Target</text>
+  <text class="txt" x="52" y="436">Technical Support Engineer | Plaid | Remote</text>
+  <text class="txt" x="52" y="466">Tags: Get Me In Now, Junior, Tier1 Target</text>
+  <text class="h" x="758" y="164">Job Detail</text>
+  <text class="txt" x="758" y="202">Role: Junior Data Engineer</text>
+  <text class="txt" x="758" y="230">Apply link: Available | Company careers: Available</text>
+  <text class="txt" x="758" y="258">Posting urgency: Immediate priority | Fit: Strong Now</text>
+  <text class="txt" x="758" y="286">Match tier: Tier1 Target | Source: ATS board</text>
+  <text class="txt" x="758" y="314">Posted: 2026-03-30 | Salary: $80k-$90k (proxy)</text>
+  <text class="txt" x="758" y="342">Packet status: no_packet | Review status: New</text>
+  <text class="txt" x="758" y="370">Application outcome: Not Applied | Archive status: Active</text>
+  <text class="txt" x="758" y="422">Action Bar: mark_review, mark_applied, move_skipped, archive_listing</text>
+  <text class="muted" x="758" y="824">Demo data only. No personal candidate identifiers are published.</text>
+</svg>
