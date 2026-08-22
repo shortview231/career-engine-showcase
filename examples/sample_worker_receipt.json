@@ -1,0 +1,26 @@
+{
+  "receipt_id": "CW-DEMO-2026-08-22T14:00:00Z",
+  "worker": "traditional-discovery-demo",
+  "mode": "public_fixture",
+  "status": "VERIFIED",
+  "started_at": "2026-08-22T14:00:00Z",
+  "completed_at": "2026-08-22T14:00:04Z",
+  "source_group": "approved_public_ats_fixture",
+  "records_scanned": 25,
+  "records_added": 0,
+  "duplicates_detected": 25,
+  "checkpoint_before": {
+    "rotation_slot": 3,
+    "cycle": 4
+  },
+  "checkpoint_after": {
+    "rotation_slot": 4,
+    "cycle": 4
+  },
+  "checkpoint_advanced_after_verified_run": true,
+  "external_actions": {
+    "applications_submitted": 0,
+    "employer_contacts": 0
+  },
+  "notes": "Sanitized fixture illustrating the public receipt contract. Values are representative and contain no live Drive identifiers, personal opportunity records, credentials, or private runtime paths."
+}
